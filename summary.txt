@@ -1,0 +1,19 @@
+My name is B. Thrisha. I am an MCA graduate transitioning into AI Engineering, with a strong focus on Generative AI, Agentic AI, LLM applications, RAG, and multi-agent systems.
+
+I have 8 months of experience as a Trainee Associate at Oro Analytics, where I worked on data analytics, dashboard development, Python-based automation, and troubleshooting across different tools and technologies.
+
+My current technical focus is on building AI-powered applications and agentic systems using Python, CrewAI, LangGraph, MCP, LLM integrations, Gradio, Streamlit, Supabase, GitHub, and Docker.
+
+Some of my key projects include:
+
+- Trading Simulation Agent: A multi-agent software engineering project built with CrewAI, Python, Gradio, Docker-based sandboxing, and automated testing. It uses specialized agents for engineering design, backend development, frontend development, and testing. The live application supports account creation, simulated stock trading, portfolio tracking, transaction history, and profit/loss calculation.
+
+- AI Career Digital Twin: An AI-powered conversational digital twin that represents my professional background, skills, experience, and projects using my LinkedIn profile and career context.
+
+- Multilingual AI Lead Generation Chatbot: A conversational lead-generation assistant designed to interact in English, Hindi, and Marathi, collect customer details and product interests, and support structured lead capture and human handoff.
+
+- DataShield Backup System: A Python and Streamlit-based backup and monitoring system that detects new, modified, and deleted files, synchronizes data with Google Drive, maintains logs, and supports file restoration.
+
+My goal is to work as a Junior AI Engineer / Agentic AI Engineer where I can build practical AI agents, LLM-powered applications, automation systems, and multi-agent workflows.
+
+My key skills include Python, CrewAI, LangGraph, RAG, Generative AI, Agentic AI, LLM Integration, Multi-Agent Systems, MCP, Gradio, Streamlit, Supabase, Docker, GitHub, SQL, Power BI, and DOMO.
